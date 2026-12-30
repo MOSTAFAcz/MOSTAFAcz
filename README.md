@@ -30,10 +30,22 @@
 
 ---
 
-### ⚡ Metrics
+### 📌 Featured Projects
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MOSTAFAcz/MOSTAFAcz/main/github-metrics.svg" alt="GitHub metrics" />
+  <a href="https://github.com/MOSTAFAcz?tab=repositories&sort=stargazers">
+    <img src="https://img.shields.io/badge/Check%20my%20repos-1a1b27?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="repos" />
+  </a>
+</div>
+
+---
+
+### ⚡ Focus
+
+<div align="center">
+
+`Cybersecurity` • `Game Dev` • `Robotics` • `Linux` • `3D Art`
+
 </div>
 
 ---
