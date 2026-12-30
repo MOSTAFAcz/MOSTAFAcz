@@ -21,7 +21,7 @@
 
 ---
 
-### 🛠️ Technologies & Tools
+### 🛠️ Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,js,unity,blender,linux,git,github,vscode&perline=8" />
@@ -29,31 +29,14 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 Profile Summary
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MOSTAFAcz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MOSTAFAcz&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&card_width=320" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=MOSTAFAcz&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
-
----
-
-### 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MOSTAFAcz&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="trophies" />
-</div>
-
----
-
-### 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MOSTAFAcz&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
+  <img src="https://raw.githubusercontent.com/MOSTAFAcz/MOSTAFAcz/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="profile details" />
+  <img src="https://raw.githubusercontent.com/MOSTAFAcz/MOSTAFAcz/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="repos per language" />
+  <img src="https://raw.githubusercontent.com/MOSTAFAcz/MOSTAFAcz/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="most commit language" />
+  <img src="https://raw.githubusercontent.com/MOSTAFAcz/MOSTAFAcz/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="stats" />
+  <img src="https://raw.githubusercontent.com/MOSTAFAcz/MOSTAFAcz/main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="productive time" />
 </div>
 
 ---
