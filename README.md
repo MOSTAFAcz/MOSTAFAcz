@@ -6,6 +6,8 @@
   <i>Building things, breaking things, learning how they work.</i>
 </p>
 
+<img src="https://komarev.com/ghpvc/?username=MOSTAFAcz&style=for-the-badge&color=7aa2f7&label=PROFILE+VIEWS" alt="profile views" />
+
 </div>
 
 ---
@@ -17,7 +19,6 @@
 - 🧊 Creating 3D models and animations in **Blender**
 - 🔐 Exploring **cybersecurity**, **Linux** and networking
 - 🤖 Interested in **robotics** and hardware projects
-- 🚀 Always learning, always shipping
 
 ---
 
@@ -29,14 +30,10 @@
 
 ---
 
-### 📊 Profile Summary
+### ⚡ Metrics
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MOSTAFAcz/MOSTAFAcz/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="profile details" />
-  <img src="https://raw.githubusercontent.com/MOSTAFAcz/MOSTAFAcz/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="repos per language" />
-  <img src="https://raw.githubusercontent.com/MOSTAFAcz/MOSTAFAcz/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="most commit language" />
-  <img src="https://raw.githubusercontent.com/MOSTAFAcz/MOSTAFAcz/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="stats" />
-  <img src="https://raw.githubusercontent.com/MOSTAFAcz/MOSTAFAcz/main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="productive time" />
+  <img src="https://raw.githubusercontent.com/MOSTAFAcz/MOSTAFAcz/main/github-metrics.svg" alt="GitHub metrics" />
 </div>
 
 ---
@@ -49,10 +46,4 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MOSTAFAcz/MOSTAFAcz/output/github-snake.svg" />
     <img alt="github-snake" src="https://raw.githubusercontent.com/MOSTAFAcz/MOSTAFAcz/output/github-snake.svg" />
   </picture>
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=MOSTAFAcz&style=for-the-badge&color=7aa2f7&label=PROFILE+VIEWS" alt="profile views" />
 </div>
